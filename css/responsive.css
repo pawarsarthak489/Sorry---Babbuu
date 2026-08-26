@@ -1,0 +1,405 @@
+/* =====================================================
+   MOBILE / RESPONSIVE
+   ===================================================== */
+
+@media (max-width: 900px) {
+
+    .screen {
+        padding: 30px 22px;
+    }
+
+    .content-container h2 {
+        font-size: 48px;
+    }
+
+}
+
+
+/* =====================================================
+   PHONE
+   ===================================================== */
+
+@media (max-width: 600px) {
+
+    body {
+        overflow: hidden;
+
+        -webkit-tap-highlight-color: transparent;
+    }
+
+
+    .screen {
+
+        padding:
+            22px 18px 105px;
+
+        align-items: center;
+
+        overflow-y: auto;
+
+        -webkit-overflow-scrolling:
+            touch;
+    }
+
+
+    /* INTRO */
+
+    .small-text,
+    .section-label {
+
+        font-size: 8px;
+
+        letter-spacing: 2.3px;
+    }
+
+
+    .intro-content h1 {
+
+        font-size:
+            clamp(55px, 17vw, 75px);
+
+        letter-spacing: -3px;
+    }
+
+
+    .typing-text {
+
+        font-size: 13px;
+
+        margin-bottom: 30px;
+    }
+
+
+    /* BUTTON */
+
+    .primary-btn {
+
+        min-height: 52px;
+
+        padding:
+            14px 22px;
+
+        font-size: 13px;
+
+        touch-action:
+            manipulation;
+    }
+
+
+    /* ERROR */
+
+    .error-card {
+
+        padding:
+            30px 18px;
+
+        border-radius: 22px;
+    }
+
+
+    .error-card h2 {
+
+        font-size: 30px;
+    }
+
+
+    .error-details p {
+
+        padding: 12px;
+
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 5px;
+    }
+
+
+    .error-message {
+
+        font-size: 12px;
+    }
+
+
+    /* CONTENT */
+
+    .content-container h2 {
+
+        font-size:
+            clamp(36px, 11vw, 50px);
+
+        letter-spacing: -1.5px;
+    }
+
+
+    .content-container > p {
+
+        font-size: 14px;
+
+        line-height: 1.7;
+    }
+
+
+    .highlight-box {
+
+        padding: 20px 16px;
+
+        margin: 25px auto;
+    }
+
+
+    .highlight-box strong {
+
+        font-size: 18px;
+    }
+
+
+    /* PROMISE */
+
+    .promise-item {
+
+        padding: 14px;
+    }
+
+
+    .promise-item p {
+
+        font-size: 12px;
+    }
+
+
+    /* METER */
+
+    .meter-container h2 {
+
+        font-size: 45px;
+
+        letter-spacing: -2px;
+
+        margin-bottom: 30px;
+    }
+
+
+    .meter {
+
+        height: 13px;
+    }
+
+
+    .meter-value {
+
+        font-size: 40px;
+    }
+
+
+    /* FINAL */
+
+    .final-content h2 {
+
+        font-size:
+            clamp(55px, 17vw, 78px);
+
+        letter-spacing: -3px;
+    }
+
+
+    .final-content > p {
+
+        font-size: 14px;
+
+        line-height: 1.7;
+    }
+
+
+    .final-content h3 {
+
+        font-size: 23px;
+    }
+
+
+    /* PHOTO */
+
+    .photo-frame {
+
+        width:
+            min(280px, 75vw);
+
+        margin:
+            24px auto;
+    }
+
+
+    /* SURPRISE */
+
+    .big-heart {
+
+        font-size: 65px;
+    }
+
+
+    .surprise-content h2 {
+
+        font-size: 52px;
+
+        letter-spacing: -2px;
+    }
+
+
+    .surprise-content > p {
+
+        font-size: 14px;
+    }
+
+
+    /* MUSIC */
+
+    .music-player {
+
+        bottom: 12px;
+
+        width:
+            calc(100% - 24px);
+
+        padding: 9px;
+
+        gap: 9px;
+
+        border-radius: 16px;
+    }
+
+
+    .music-icon {
+
+        width: 36px;
+        height: 36px;
+
+        font-size: 16px;
+    }
+
+
+    .music-info {
+
+        min-width: 70px;
+    }
+
+
+    .music-label {
+
+        font-size: 6px;
+
+        letter-spacing: 1.3px;
+    }
+
+
+    .music-title {
+
+        font-size: 10px;
+    }
+
+
+    .music-player audio {
+
+        height: 34px;
+    }
+
+}
+
+
+/* =====================================================
+   VERY SMALL PHONE
+   ===================================================== */
+
+@media (max-width: 380px) {
+
+    .screen {
+
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+
+    .music-info {
+
+        display: none;
+    }
+
+
+    .music-player {
+
+        width:
+            calc(100% - 20px);
+    }
+
+
+    .photo-frame {
+
+        width:
+            min(250px, 72vw);
+    }
+
+
+    .final-content h2 {
+
+        font-size: 53px;
+    }
+
+}
+
+
+/* =====================================================
+   LANDSCAPE PHONE
+   ===================================================== */
+
+@media (max-height: 600px) and (max-width: 900px) {
+
+    .screen {
+
+        align-items:
+            flex-start;
+
+        padding-top: 20px;
+    }
+
+
+    .intro-content h1 {
+
+        font-size: 45px;
+    }
+
+
+    .big-heart {
+
+        font-size: 45px;
+    }
+
+}
+
+
+/* =====================================================
+   NOTCH / SAFE AREA
+   ===================================================== */
+
+@supports (
+    padding: env(safe-area-inset-bottom)
+) {
+
+    .screen {
+
+        padding-bottom:
+            max(
+                105px,
+                env(safe-area-inset-bottom)
+            );
+    }
+
+
+    .music-player {
+
+        bottom:
+            max(
+                12px,
+                env(safe-area-inset-bottom)
+            );
+    }
+
+}
