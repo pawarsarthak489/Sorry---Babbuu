@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#0b0710"
+    >
+
+    <title>One Little Sorry ♡</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+
+<body>
+
+    <!-- BACKGROUND -->
+    <div class="background">
+        <div class="gradient-orb orb-one"></div>
+        <div class="gradient-orb orb-two"></div>
+        <div class="stars"></div>
+        <div class="particles"></div>
+    </div>
+
+
+    <!-- =========================
+         SCREEN 1 — INTRO
+         ========================= -->
+
+    <section
+        class="screen active"
+        id="intro"
+    >
+
+        <div class="intro-content">
+
+            <div class="small-text">
+                A LITTLE SOMETHING FOR YOU
+            </div>
+
+            <h1>
+                Hey...
+            </h1>
+
+            <p class="typing-text">
+                I think I owe you a sorry.
+            </p>
+
+            <button
+                class="primary-btn"
+                id="openBtn"
+            >
+                Open this ♡
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SCREEN 2 — ERROR
+         ========================= -->
+
+    <section
+        class="screen"
+        id="error-screen"
+    >
+
+        <div class="error-card">
+
+            <div class="error-icon">
+                !
+            </div>
+
+            <div class="section-label">
+                SYSTEM MESSAGE
+            </div>
+
+            <h2>
+                Something went<br>
+                a little wrong.
+            </h2>
+
+            <div class="error-details">
+
+                <p>
+                    <span>STATUS</span>
+                    <strong>Not my best moment</strong>
+                </p>
+
+                <p>
+                    <span>CAUSE</span>
+                    <strong>Overthinking + speaking too quickly</strong>
+                </p>
+
+                <p>
+                    <span>FIX</span>
+                    <strong>Actually listening and communicating</strong>
+                </p>
+
+            </div>
+
+            <p class="error-message">
+                No excuses. Just me admitting
+                that I could have handled it better.
+            </p>
+
+            <button
+                class="primary-btn"
+                id="fixBtn"
+            >
+                Let me explain →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SCREEN 3 — EXPLANATION
+         ========================= -->
+
+    <section
+        class="screen"
+        id="meaning-screen"
+    >
+
+        <div class="content-container">
+
+            <div class="section-label">
+                WHAT I REALLY MEANT
+            </div>
+
+            <h2>
+                I got a little<br>
+                lost in my thoughts.
+            </h2>
+
+            <p>
+                I was thinking about the future and
+                a few things started getting into my head.
+                And instead of taking a moment,
+                understanding what I was feeling,
+                and talking to you properly...
+                I said some things without thinking enough.
+            </p>
+
+            <div class="highlight-box">
+
+                <span>
+                    THE PART I REGRET
+                </span>
+
+                <strong>
+                    I should have thought before I spoke.
+                </strong>
+
+            </div>
+
+            <p>
+                I know words can sometimes sound very
+                different from what we actually mean.
+                And if anything I said made you feel
+                bad, confused, or unsure about us,
+                <strong>I'm genuinely sorry.</strong>
+            </p>
+
+            <button
+                class="primary-btn"
+                id="promiseBtn"
+            >
+                One thing I want you to know →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SCREEN 4 — PROMISE
+         ========================= -->
+
+    <section
+        class="screen"
+        id="promise-screen"
+    >
+
+        <div class="content-container">
+
+            <div class="section-label">
+                MY PROMISE
+            </div>
+
+            <h2>
+                I'll do<br>
+                better.
+            </h2>
+
+            <p>
+                Not just say it. Actually try to.
+            </p>
+
+            <div class="promise-list">
+
+                <div class="promise-item">
+
+                    <span>01</span>
+
+                    <p>
+                        I'll think before I speak,
+                        especially when I'm overwhelmed.
+                    </p>
+
+                </div>
+
+                <div class="promise-item">
+
+                    <span>02</span>
+
+                    <p>
+                        I'll communicate instead of
+                        letting my thoughts make things worse.
+                    </p>
+
+                </div>
+
+                <div class="promise-item">
+
+                    <span>03</span>
+
+                    <p>
+                        And most importantly,
+                        I won't repeat this mistake.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="final-promise">
+
+                <span>♡</span>
+
+                <p>
+                    I don't expect you to forget it instantly.
+                    I just want to show you that
+                    I understood my mistake.
+                </p>
+
+            </div>
+
+            <button
+                class="primary-btn"
+                id="sorryMeterBtn"
+            >
+                Okay... how sorry am I? →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SCREEN 5 — SORRY METER
+         ========================= -->
+
+    <section
+        class="screen"
+        id="meter-screen"
+    >
+
+        <div class="meter-container">
+
+            <div class="section-label">
+                VERY SCIENTIFIC CALCULATION
+            </div>
+
+            <h2>
+                Sorry Level
+            </h2>
+
+            <div class="meter">
+
+                <div
+                    class="meter-fill"
+                    id="meterFill"
+                ></div>
+
+            </div>
+
+            <div
+                class="meter-value"
+                id="meterNumber"
+            >
+                0
+            </div>
+
+            <p id="meterMessage">
+                Calculating how badly I messed up...
+            </p>
+
+            <button
+                class="primary-btn"
+                id="calculateBtn"
+            >
+                Calculate my sorry
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SCREEN 6 — FINAL
+         ========================= -->
+
+    <section
+        class="screen"
+        id="final-screen"
+    >
+
+        <div class="final-content">
+
+            <div class="final-heart">
+                ♡
+            </div>
+
+            <div class="section-label">
+                ONE LAST THING
+            </div>
+
+            <h2>
+                I'm sorry.
+            </h2>
+
+            <p>
+                I don't want this little mistake
+                to become something bigger than it needs to be.
+            </p>
+
+            <p>
+                You mean a lot to me, and I never want
+                my overthinking or one badly-worded moment
+                to make you feel otherwise.
+            </p>
+
+            <div class="final-promise">
+
+                <span>♡</span>
+
+                <p>
+                    I'll be more careful with my words,
+                    more honest about what I'm feeling,
+                    and better at talking things through.
+                </p>
+
+            </div>
+
+            <h3>
+                No excuses.<br>
+                Just a genuine sorry.
+            </h3>
+
+            <button
+                class="primary-btn"
+                id="surpriseBtn"
+            >
+                One more thing... ♡
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SCREEN 7 — SURPRISE
+         ========================= -->
+
+    <section
+        class="screen"
+        id="surprise-screen"
+    >
+
+        <div class="surprise-content">
+
+            <div class="big-heart">
+                ❤️
+            </div>
+
+            <div class="section-label">
+                AND YES...
+            </div>
+
+            <h2>
+                Still us.
+            </h2>
+
+            <p>
+                One silly moment doesn't define
+                everything we've built together.
+            </p>
+
+
+            <!-- PHOTO -->
+
+            <div class="photo-frame">
+
+                <div class="photo-glow"></div>
+
+                <div class="photo-inner">
+
+                    <img
+                        src="assets/images/our-photo.jpeg"
+                        alt="A special memory"
+                    >
+
+                    <div class="photo-overlay">
+
+                        <span>
+                            ONE OF MY FAVOURITE MEMORIES
+                        </span>
+
+                        <strong>
+                            ♡
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <p class="final-message">
+
+                I'm sorry for the things I said
+                without thinking.
+
+                <br><br>
+
+                I'll make sure my actions show you
+                that I really mean this.
+
+            </p>
+
+            <div class="signature">
+                — Yours, always ♡
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         MUSIC PLAYER
+         ========================= -->
+
+    <div class="music-player">
+
+        <div class="music-icon">
+            ♫
+        </div>
+
+        <div class="music-info">
+
+            <span class="music-label">
+                NOW PLAYING
+            </span>
+
+            <span class="music-title">
+                Our Song ♡
+            </span>
+
+        </div>
+
+        <audio
+            id="backgroundMusic"
+            controls
+            preload="auto"
+        >
+
+            <source
+                src="./assets/music/song.mp3"
+                type="audio/mpeg"
+            >
+
+        </audio>
+
+    </div>
+
+
+    <script src="js/script.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/interactions.js"></script>
+
+</body>
+
+</html>
